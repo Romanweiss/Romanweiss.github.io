@@ -37,6 +37,8 @@ jobs:
           cp script.js site/
           cp .nojekyll site/
           cp -r assets site/assets
+          mkdir site/industry
+          cp industry/index.html industry/styles.css industry/script.js site/industry/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
