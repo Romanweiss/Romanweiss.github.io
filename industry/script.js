@@ -20,6 +20,67 @@ const printMedia = window.matchMedia("print");
 const experienceDetails = Array.from(document.querySelectorAll(".experience-list details"));
 const storagePrefix = "industry-resume:";
 
+function openMilestone() {
+  const job = document.getElementById(location.hash.slice(1));
+  if (job?.matches(".experience-list details")) job.open = true;
+}
+
+for (const link of document.querySelectorAll(".journey a")) {
+  link.addEventListener("click", () => {
+    document.getElementById(link.hash.slice(1)).open = true;
+  });
+}
+window.addEventListener("hashchange", openMilestone);
+openMilestone();
+
+const viewer = document.querySelector(".viewer");
+const viewerContent = viewer.querySelector(".viewer-content");
+const zoom = viewer.querySelector(".zoom");
+zoom.addEventListener("click", () => {
+  const actual = viewerContent.classList.toggle("actual");
+  zoom.setAttribute("aria-pressed", String(actual));
+  if (actual) viewerContent.focus();
+});
+for (const preview of document.querySelectorAll(".preview")) {
+  preview.addEventListener("click", () => {
+    const image = preview.querySelector("img").cloneNode();
+    image.loading = "eager";
+    viewer.querySelector("#viewer-title").textContent = preview.textContent.trim();
+    viewerContent.replaceChildren(image);
+    viewer.showModal();
+  });
+}
+viewer.addEventListener("click", (event) => {
+  if (event.target === viewer) viewer.close();
+});
+viewer.addEventListener("close", () => {
+  viewerContent.replaceChildren();
+  viewerContent.classList.remove("actual");
+  zoom.setAttribute("aria-pressed", "false");
+});
+
+const menuButton = document.querySelector(".menu-button");
+menuButton.addEventListener("click", () => {
+  const expanded = menuButton.getAttribute("aria-expanded") === "true";
+  menuButton.setAttribute("aria-expanded", String(!expanded));
+});
+
+function closeMenu(event) {
+  if (!menuButton.contains(event.target)) menuButton.setAttribute("aria-expanded", "false");
+}
+
+document.addEventListener("click", closeMenu);
+document.addEventListener("focusin", (event) => {
+  if (!event.target.closest(".site-nav")) closeMenu(event);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.focus();
+  }
+});
+
 function readPreference(key) {
   try {
     return localStorage.getItem(storagePrefix + key);

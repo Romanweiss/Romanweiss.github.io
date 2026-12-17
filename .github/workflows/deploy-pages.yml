@@ -37,7 +37,8 @@ jobs:
           cp script.js site/
           cp .nojekyll site/
           cp -r assets site/assets
-          mkdir site/industry
+          mkdir -p site/industry/assets
+          cp industry/assets/{portrait,academy,lab,model,football}.webp site/industry/assets/
           cp industry/index.html industry/styles.css industry/script.js site/industry/
 
       - name: Upload artifact

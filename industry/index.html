@@ -20,7 +20,10 @@
   <header class="site-header">
     <div class="shell header-layout">
       <a class="brand" href="#main" aria-label="RS. Роман Щербинин, начало страницы" data-en-label="RS. Roman Shcherbinin, top of page">RS<span>.</span></a>
-      <nav class="site-nav" aria-label="Разделы резюме" data-en-label="Resume sections">
+      <button class="menu-button" type="button" aria-controls="sections" aria-expanded="false" aria-label="Разделы резюме" data-en-label="Resume sections">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 4h18M1 10h18M1 16h18"/></svg>
+      </button>
+      <nav class="site-nav" id="sections" aria-label="Разделы резюме" data-en-label="Resume sections">
         <a href="#profile" data-en="Profile">Профиль</a>
         <a href="#experience" data-en="Experience">Опыт</a>
         <a href="#projects" data-en="Projects">Проекты</a>
@@ -47,10 +50,16 @@
     <section class="hero" aria-labelledby="name">
       <div class="shell hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow" data-en="Digitalization / Automation / Data">Цифровизация / Автоматизация / Данные</p>
+          <p class="eyebrow" lang="en">Data Engineering · IT · AI · Business Management</p>
           <h1 id="name" data-en="Roman Shcherbinin">Роман Щербинин</h1>
-          <p class="hero-role" data-en="Digitalization and Business Process Automation Specialist">Специалист по цифровизации и автоматизации бизнес-процессов</p>
-          <p class="hero-tagline" data-en="From understanding business to building digital systems.">От понимания бизнеса к созданию цифровых систем.</p>
+          <p class="hero-role" data-en="Digital Transformation, Automation and Logistics Management">Цифровизация, автоматизация и управление в логистике</p>
+          <p class="hero-tagline" data-en="I helped build a transport company from the ground up. Now I build tools for reporting and analytics.">Строил транспортную компанию с нуля, теперь сам создаю инструменты для учёта и аналитики</p>
+          <div class="print-only print-contacts">
+            <a href="mailto:romanweib@gmail.com">romanweib@gmail.com</a>
+            <a href="tel:+79250552269">+7 (925) 055-22-69</a>
+            <a href="https://t.me/Romanweib">Telegram: @Romanweib</a>
+            <a href="https://github.com/Romanweiss">GitHub: Romanweiss</a>
+          </div>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">
               <span data-en="View projects">Смотреть проекты</span><span aria-hidden="true">↘</span>
@@ -59,9 +68,14 @@
               <span data-en="Download PDF">Скачать PDF</span><span aria-hidden="true">↓</span>
             </button>
           </div>
+          <div class="quick-links screen-only">
+            <a href="https://github.com/Romanweiss">GitHub</a>
+            <a href="https://t.me/Romanweib">Telegram</a>
+            <a href="mailto:romanweib@gmail.com">romanweib@gmail.com</a>
+          </div>
         </div>
         <div class="hero-visual">
-          <img class="portrait" src="../assets/profile.jpg" width="960" height="1280" alt="" fetchpriority="high">
+          <img class="portrait" src="./assets/portrait.webp" width="720" height="900" alt="" fetchpriority="high">
           <svg class="topography" viewBox="0 0 260 290" fill="none" aria-hidden="true">
             <g stroke="currentColor">
               <path d="M79 299C-23 245-13 202 70 160c88-44 61-120 210-158"/>
@@ -77,132 +91,311 @@
     </section>
 
     <div class="shell resume-content">
-      <section class="section" aria-labelledby="metrics-title">
-        <h2 id="metrics-title" data-en="Key figures">Ключевые показатели</h2>
-        <ul class="metrics-grid">
-          <li class="metric featured"><strong>13+</strong><span data-en="Years of professional experience">лет профессионального опыта</span></li>
-          <li class="metric"><strong data-en="9.5/10">9,5/10</strong><span data-en="Nova Data project defense score">оценка защиты проекта Nova Data</span></li>
-          <li class="metric"><strong>≈100</strong><span data-en="Container shipments per month at Magtrak">контейнерных перевозок в месяц в «Магтраке»</span></li>
-          <li class="metric"><strong>2 → 7</strong><span data-en="Container trucks as the company fleet expanded">контейнеровозов при расширении автопарка компании</span></li>
-          <li class="metric"><strong>2</strong><span data-en="Specialists trained from scratch">специалиста, обученных с нуля</span></li>
-          <li class="metric"><strong data-en="≈RUB 1M">≈1 млн ₽</strong><span data-en="In government support. I organized the application process.">государственной поддержки. Организовал оформление заявки.</span></li>
+      <section class="section narrative" aria-labelledby="achievements-title">
+        <h2 id="achievements-title" data-en="What I’ve done">Что уже сделал</h2>
+        <ul class="achievements">
+          <li data-en="Set up Magtrak’s operations from scratch with funding from an investor. Became General Director in 2019. The container truck fleet grew from two to seven.">В «Магтраке» выстроил работу с нуля (финансировал проект инвестор), с 2019 года был генеральным директором. Парк контейнеровозов вырос с 2 до 7.</li>
+          <li data-en="Introduced management accounting that showed the profit or loss on each shipment.">Внедрил управленческий учёт, показывающий финансовый результат каждой перевозки.</li>
+          <li data-en="Prepared the application that secured about RUB 1 million in government support for the company.">Подготовил заявку, по которой компания получила около 1 млн ₽ господдержки.</li>
+          <li data-en="I’m developing a tool that recovers contacts from archived email, with the goal of also reconstructing employees’ areas of responsibility.">Разрабатываю инструмент для восстановления контактов из архива писем. Следующая цель — определять по переписке зоны ответственности сотрудников.</li>
         </ul>
       </section>
 
-      <section id="profile" class="section profile" aria-labelledby="profile-title">
+      <section id="profile" class="section narrative" aria-labelledby="profile-title">
         <h2 id="profile-title" data-en="Professional profile">Профессиональный профиль</h2>
-        <p data-en="My background combines business operations, management, and hands-on data engineering. I focus on digitizing processes, automating routine work, and building systems that help teams use their data.">Мой опыт объединяет управление, операционную работу и практику инженерии данных. Мой фокус — цифровизация процессов, автоматизация рутинных задач и создание систем, которые помогают командам работать с данными.</p>
-        <p data-en="My projects cover data pipelines, analytics APIs, and interactive visualizations. I also use AI-assisted development, including in Awakening Academy.">В проектах работаю с пайплайнами данных, аналитическими API и интерактивными визуализациями. Применяю AI-assisted development, в том числе в Awakening Academy.</p>
-      </section>
-
-      <section id="projects" class="section" aria-labelledby="projects-title">
-        <h2 id="projects-title" data-en="Selected technology projects">Избранные технологические проекты</h2>
-        <div class="projects-grid">
-          <article class="project" aria-labelledby="academy-title">
-            <h3 id="academy-title" lang="en">Awakening Academy</h3>
-            <p class="project-meta" data-en="Private repository">Приватный репозиторий</p>
-            <p data-en="Educational modules with interactive scientific models, 2D and 3D visualization, and knowledge checks. AI tools assist development.">Учебные модули с интерактивными научными моделями, 2D- и 3D-визуализацией и проверкой знаний. В разработке используются AI-инструменты.</p>
-            <div class="architecture">
-              <svg viewBox="0 0 300 38" fill="none" aria-hidden="true"><path d="M43 19h214m-147-4 4 4-4 4m76-8 4 4-4 4" stroke="currentColor"/><circle cx="43" cy="19" r="5"/><circle cx="150" cy="19" r="5"/><circle cx="257" cy="19" r="5"/></svg>
-              <ol><li data-en="Modules">Модули</li><li data-en="2D / 3D models">2D / 3D модели</li><li data-en="Knowledge checks">Проверка знаний</li></ol>
-            </div>
-            <p class="stack" lang="en">React · TypeScript · Vite · Tailwind CSS · Three.js · Plotly · Docker · GitHub Actions</p>
-          </article>
-          <article class="project" aria-labelledby="football-title">
-            <h3 id="football-title" lang="en">Football Data Platform</h3>
-            <p data-en="Sports data pipelines use a Bronze, Silver, and Gold architecture. The platform includes an API and analytics for processed data.">Пайплайны обработки спортивных данных организованы по слоям Bronze, Silver и Gold. Платформа включает API и аналитику по обработанным данным.</p>
-            <div class="architecture">
-              <svg viewBox="0 0 300 38" fill="none" aria-hidden="true"><path d="M43 19h214m-147-4 4 4-4 4m76-8 4 4-4 4" stroke="currentColor"/><rect x="38" y="14" width="10" height="10"/><rect x="145" y="14" width="10" height="10"/><rect x="252" y="14" width="10" height="10"/></svg>
-              <ol lang="en"><li>Bronze</li><li>Silver</li><li>Gold</li></ol>
-            </div>
-            <p class="stack" lang="en">Python · PostgreSQL · ClickHouse · Airflow · PySpark · S3 · Django REST Framework · React</p>
-          </article>
-          <article class="project project-wide" aria-labelledby="email-title">
-            <div>
-              <h3 id="email-title" lang="en">Email Intelligence Pipeline</h3>
-              <p class="project-meta" data-en="In development · Technical snapshot: Oct 16, 2026">В разработке · Технический снимок от 16.10.2026</p>
-              <p data-en="Archives email over IMAP, extracts entities, and builds dbt data marts. The pipeline includes data integrity and quality checks, identity resolution, and manual review.">Пайплайн архивирует письма через IMAP, извлекает сущности и формирует витрины dbt. Предусмотрены проверки целостности и качества данных, сопоставление идентичностей и ручная проверка.</p>
-              <div class="architecture">
-                <svg viewBox="0 0 300 38" fill="none" aria-hidden="true"><path d="M43 19h214m-147-4 4 4-4 4m76-8 4 4-4 4" stroke="currentColor"/><circle cx="43" cy="19" r="5"/><circle cx="150" cy="19" r="5"/><circle cx="257" cy="19" r="5"/></svg>
-                <ol lang="en"><li>IMAP</li><li>PostgreSQL</li><li>dbt</li></ol>
-              </div>
-              <p class="stack" lang="en">Python · IMAP · PostgreSQL · dbt · Docker</p>
-            </div>
-            <ul class="project-numbers" aria-label="Масштаб проекта" data-en-label="Project scale">
-              <li><strong data-en="5,073">5 073</strong><span data-en="archived emails">архивированных писем</span></li>
-              <li><strong data-en="216,662">216 662</strong><span data-en="extracted entity records">извлечённых записей сущностей</span></li>
-              <li><strong>27 / 72</strong><span data-en="dbt data marts / tests">витрин dbt / теста</span></li>
-            </ul>
-          </article>
+        <div>
+          <p data-en="I bring an operations manager’s perspective to building software. I start by working out what the team needs to decide and what data can support that decision. I’m interested in IT roles that improve business processes and in logistics leadership roles where I can put these tools to work.">Подхожу к разработке с позиции руководителя, который отвечает за работу команды. Сначала выясняю, какое решение нужно принять и какие данные для этого нужны. Рассматриваю IT-роли с фокусом на автоматизацию бизнес-процессов и руководящие позиции в логистике, где могу применять эти инструменты на практике.</p>
         </div>
+        <ol class="journey" aria-label="Этапы профессионального развития" data-en-label="Career milestones">
+          <li><a href="#trade"><time>2012</time><span data-en="International trade">Международная торговля</span></a></li>
+          <li><a href="#business"><time>2017</time><span data-en="Entrepreneurship">Предпринимательство</span></a></li>
+          <li><a href="#management"><time>2019</time><span data-en="Business management">Управление компанией</span></a></li>
+          <li><a href="#it"><time>2023</time><span data-en="IT and automation">IT и автоматизация</span></a></li>
+          <li><a href="#data"><time>2025</time><span data-en="Data engineering">Инженерия данных</span></a></li>
+          <li><a href="#digital"><time>2026</time><span data-en="Digital transformation in logistics">Цифровизация логистики</span></a></li>
+        </ol>
       </section>
 
       <section id="experience" class="section" aria-labelledby="experience-title">
         <h2 id="experience-title" data-en="Professional experience">Профессиональный опыт</h2>
         <div class="experience-list">
-          <details open>
-            <summary><span>Nova Data</span><span class="date" data-en="Oct 2025 – Mar 2026">окт. 2025 – март 2026</span></summary>
-            <p data-en="Data engineering internship. Final project defense score: 9.5/10.">Стажировка по инженерии данных. Оценка защиты итогового проекта: 9,5/10.</p>
+          <details id="digital" open>
+            <summary>
+              <span class="employer" data-en="AST LLC">ООО «АСТ»</span>
+              <span class="position" data-en="Head of Logistics Digital Transformation">Руководитель направления цифровизации логистики</span>
+              <span class="date" data-en="Mar 2026 – present">Март 2026 — настоящее время</span>
+            </summary>
+            <div class="job-body">
+              <ul>
+                <li data-en="Extended an existing Python scraper for 2GIS with a web interface, containerized the application and set up structured data exports.">Доработал Python-парсер 2GIS: создал веб-интерфейс, упаковал приложение в контейнер и настроил выгрузку структурированных данных.</li>
+                <li data-en="Select digital tools for sales and operations.">Подбираю цифровые инструменты для продаж и операционной работы.</li>
+                <li data-en="Built a database of prospective customers in Yakutia for the sales team.">Сформировал для отдела продаж базу потенциальных клиентов в Якутии.</li>
+                <li data-en="Assess opportunities to automate workflows and improve internal information systems.">Оцениваю, какие процессы можно автоматизировать и как доработать внутренние информационные системы.</li>
+                <li data-en="Set up and administer corporate email services.">Организовал работу корпоративной почты и администрирую почтовые сервисы.</li>
+              </ul>
+            </div>
           </details>
-          <details>
-            <summary><span data-en="Alliance DV">Альянс ДВ</span><span class="date" data-en="Feb 2023 – Mar 2026">фев. 2023 – март 2026</span></summary>
-            <p data-en="Software Engineer / Data Specialist.">Инженер-программист / специалист по работе с данными.</p>
+          <details id="data">
+            <summary>
+              <span class="employer" data-en="Nova Data">Nova Data</span>
+              <span class="position" data-en="Data Engineering Intern">Data Engineer — стажировка</span>
+              <span class="date" data-en="Oct 2025 – Mar 2026">Октябрь 2025 — март 2026</span>
+            </summary>
+            <div class="job-body">
+              <p class="screen-only" data-en="Hands-on training in data engineering and big data. I designed, built and defended end-to-end projects independently.">Практическая стажировка по инженерии данных и Big Data с индивидуальной разработкой и защитой комплексных проектов.</p>
+              <p class="print-only" data-en="Built batch and streaming pipelines, analytical marts and Spark jobs. Orchestrated workflows in Airflow, containerized services and set up monitoring.">Создавал пакетные и потоковые пайплайны, аналитические витрины и задачи PySpark. Настраивал оркестрацию в Airflow, контейнеризацию и мониторинг.</p>
+              <ul class="screen-only">
+                <li data-en="Built ETL/ELT pipelines and analytical data marts.">Построение ETL/ELT-пайплайнов и аналитических витрин.</li>
+                <li data-en="Processed data streams with Apache Kafka.">Потоковая обработка данных с использованием Apache Kafka.</li>
+                <li data-en="Worked with PostgreSQL, ClickHouse, MongoDB and S3 object storage.">Работа с PostgreSQL, ClickHouse, MongoDB и объектными хранилищами S3.</li>
+                <li data-en="Processed, transformed and aggregated data in PySpark.">Обработка, трансформация и агрегация данных с помощью PySpark.</li>
+                <li data-en="Orchestrated data workflows with Apache Airflow.">Оркестрация процессов обработки данных через Apache Airflow.</li>
+                <li data-en="Containerized services and monitored infrastructure.">Контейнеризация сервисов и мониторинг инфраструктуры.</li>
+              </ul>
+              <h3 data-en="Capstone project: ProbablyFresh Analytics Platform">Итоговый проект — ProbablyFresh Analytics Platform.</h3>
+              <p data-en="An end-to-end retail analytics platform that turns purchase records into data marts and features describing customer behavior.">Комплексная аналитическая платформа обработки данных розничной торговли: от получения информации о покупках до формирования аналитических витрин и признаков покупательского поведения.</p>
+              <p class="stack" data-en="Architecture: JSON → MongoDB → Kafka → ClickHouse → PySpark → S3.">Архитектура: JSON → MongoDB → Kafka → ClickHouse → PySpark → S3.</p>
+              <p class="result" data-en="I built and defended the project independently, earning 9.5/10.">Индивидуальная разработка и защита проекта — 9,5/10.</p>
+            </div>
           </details>
-          <details>
-            <summary><span data-en="Magtrak">Магтрак</span><span class="date">2018–2022</span></summary>
-            <p><span data-en="Operations Data Analyst / Head of Container Transport. Official term as General Director:">Аналитик операционных данных / руководитель отдела контейнерных перевозок. Официальный период работы генеральным директором:</span> <span class="date" data-en="Apr 1, 2019 – Dec 28, 2020">01.04.2019–28.12.2020</span>.</p>
-            <p data-en="The company handled around 100 container shipments per month, and its fleet expanded from two to seven container trucks.">Компания выполняла около 100 контейнерных перевозок в месяц. Автопарк увеличился с двух до семи контейнеровозов.</p>
+          <details id="it" open>
+            <summary>
+              <span class="employer" data-en="Alliance DV LLC">ООО «Альянс ДВ»</span>
+              <span class="position" data-en="Software Engineer / Automation and Analytics Specialist">Инженер-программист / Специалист по автоматизации и аналитике</span>
+              <span class="date" data-en="Feb 2023 – Mar 2026">Февраль 2023 — март 2026</span>
+            </summary>
+            <div class="job-body">
+              <p class="screen-only" data-en="Automated logistics workflows, analyzed finances, set up IT infrastructure and supported business administration.">Автоматизация логистических процессов, финансовая аналитика, организация IT-инфраструктуры и административное сопровождение деятельности компании.</p>
+              <ul class="print-only">
+                <li data-en="Built a shipment register for three employees using Google Forms, Sheets and Apps Script, with automated assignments and editing restrictions.">Внедрил учёт перевозок для трёх сотрудников в Google Forms, Sheets и Apps Script с автоматическим назначением ответственных и ограничением правок.</li>
+                <li data-en="Built profitability and leased fleet analysis tools, streamlined receivables reporting from 1C and analyzed a potential acquisition using AI tools.">Разработал расчёты рентабельности перевозок и эффективности лизингового транспорта. Оптимизировал отчётность по задолженности из 1С. С помощью ИИ анализировал документы для оценки покупки бизнеса.</li>
+                <li data-en="Coordinated development of the Django website, managed contracts and helped arrange trial freight shipments to Kaliningrad.">Координировал разработку сайта на Django, вёл договорную работу и участвовал в организации тестовых отправок сборных грузов в Калининград.</li>
+                <li class="result" data-en="Trained two new logistics specialists who began working independently within one to two months.">Обучил с нуля двух специалистов по логистике. Через 1–2 месяца они работали самостоятельно.</li>
+              </ul>
+              <ul class="screen-only">
+                <li class="result" data-en="Designed and deployed a shipment registration system for three employees using Google Forms, Google Sheets and Apps Script. Automated data transfers and assignment of responsibilities, and restricted editing of key shipment details.">Спроектировал и внедрил систему регистрации перевозок на базе Google Forms, Google Sheets и Apps Script для трёх сотрудников. Реализовал автоматический перенос данных, закрепление ответственных и ограничение редактирования основных сведений о перевозках.</li>
+                <li data-en="Built tools to calculate shipment profitability and assess the performance of leased vehicles.">Создал инструменты расчёта рентабельности перевозок и оценки эффективности использования лизингового транспорта.</li>
+                <li data-en="Streamlined accounts receivable reporting using data exported from 1C.">Оптимизировал подготовку аналитической отчётности по дебиторской задолженности на основе выгрузок из 1С.</li>
+                <li data-en="Coordinated development of the company website in Python and Django. Defined requirements, worked with developers and administered the site.">Координировал разработку корпоративного сайта на Python/Django, формировал требования, взаимодействовал с разработчиками и администрировал сайт.</li>
+                <li data-en="Used AI tools to analyze financial documents for a potential business acquisition.">Проводил финансовый анализ документации при рассмотрении потенциального приобретения бизнеса с применением инструментов искусственного интеллекта.</li>
+                <li data-en="Managed contracts and coordinated with customers and carriers.">Организовывал договорную работу, взаимодействие с клиентами и транспортными компаниями.</li>
+                <li data-en="Helped expand the customer base and organize trial shipments of consolidated freight to Kaliningrad.">Участвовал в развитии клиентской базы и организации тестовых отправок сборных грузов в Калининград.</li>
+                <li class="result" data-en="Trained two colleagues with no prior logistics experience. Prepared instructions, training materials and practical exercises. Both began working independently within one to two months and continue to work in road and multimodal transport.">Обучил двух сотрудников логистике с нуля. Подготовил инструкции, рабочие материалы и практические задания. Через 1–2 месяца сотрудники приступили к самостоятельной деятельности и продолжают карьеру в автомобильных и мультимодальных перевозках.</li>
+              </ul>
+            </div>
           </details>
-          <details>
-            <summary><span data-en="MebelVia">Мебельвиа</span><span class="date">2017–2018</span></summary>
-            <p data-en="Furniture retail franchise. Store operations, supplier relationships, accounting, and sales management.">Франшиза мебельной розницы. Операционное управление магазинами, работа с поставщиками, финансовый учёт и продажи.</p>
+          <details id="management" open>
+            <summary>
+              <span class="employer" data-en="Magtrak LLC">ООО «Магтрак»</span>
+              <span class="position" data-en="General Director / Head of Container Transport">Генеральный директор / Руководитель отдела контейнерных перевозок</span>
+              <span class="date" data-en="Mar 2018 – Feb 2022">Март 2018 — февраль 2022</span>
+            </summary>
+            <div class="job-body">
+              <p class="print-only" data-en="Set up company operations from scratch with investor funding. General Director: Apr 1, 2019 – Dec 28, 2020. Head of Container Transport from Dec 28, 2020.">Выстроил работу компании с нуля при финансировании инвестором. Генеральный директор: 01.04.2019–28.12.2020. Руководитель отдела контейнерных перевозок с 28.12.2020.</p>
+              <p class="print-only" data-en="Organized around 100 container shipments a month. Helped grow the fleet from two to seven trucks. Introduced per-shipment accounting, set up IT infrastructure and filed an application that secured about RUB 1 million in government support.">Организовал около 100 контейнерных перевозок в месяц. Участвовал в расширении парка с 2 до 7 машин. Внедрил учёт по каждой перевозке, организовал IT-инфраструктуру и подготовил заявку, по которой компания получила около 1 млн ₽ господдержки.</p>
+              <div class="screen-only">
+                <p data-en="Set up operations, contract management, IT infrastructure and management accounting from scratch. An investor funded the project. I took over as General Director in 2019.">Выстроил с нуля операционные процессы, договорную работу, IT-инфраструктуру и управленческий учёт. Проект финансировал инвестор. В 2019 году стал генеральным директором.</p>
+                <h3 data-en="Career progression">Карьерный путь:</h3>
+                <ul>
+                  <li data-en="2018–2019: set up and launched operations.">2018–2019 — организация и запуск деятельности компании.</li>
+                  <li data-en="Apr 1, 2019 – Dec 28, 2020: General Director.">01.04.2019–28.12.2020 — генеральный директор.</li>
+                  <li data-en="From Dec 28, 2020: Head of Container Transport.">С 28.12.2020 — руководитель отдела контейнерных перевозок.</li>
+                </ul>
+                <h3 data-en="Key results">Основные результаты:</h3>
+                <ul>
+                  <li class="result" data-en="Organized operations as the company grew to handle around 100 container shipments a month.">Организовал операционную деятельность предприятия, достигшего объёма около 100 контейнерных перевозок ежемесячно.</li>
+                  <li class="result" data-en="Helped expand the fleet from two to seven container trucks. The company grew to about 16 employees.">Участвовал в расширении автопарка с 2 до 7 контейнеровозов. Общая численность компании достигла порядка 16 сотрудников.</li>
+                  <li data-en="Coordinated work with 15–20 regular customers and with road and rail carriers.">Организовал взаимодействие с пулом из 15–20 постоянных клиентов, автомобильными и железнодорожными перевозчиками.</li>
+                  <li data-en="Built a management accounting system that tracked revenue, costs, VAT and profit or loss for each shipment.">Создал систему управленческого финансового учёта с детализацией доходов, себестоимости, НДС и финансового результата каждой перевозки.</li>
+                  <li data-en="Introduced regular analytical reports to make financial transactions transparent and identify discrepancies in calculations.">Внедрил регулярную аналитическую отчётность, обеспечившую прозрачность финансовых операций и выявление расхождений в расчётах.</li>
+                  <li data-en="Set up the company’s IT infrastructure, including an on-site 1C server, workstations, MikroTik networking equipment and remote access.">Организовал IT-инфраструктуру компании: локальный сервер 1С, рабочие места, сетевое оборудование MikroTik и удалённый доступ.</li>
+                  <li class="result" data-en="Personally prepared the documentation and coordinated the application that secured approximately RUB 1 million in government support during the pandemic.">Самостоятельно подготовил документацию и организовал получение государственной поддержки бизнеса в период пандемии на сумму около 1 млн рублей.</li>
+                  <li data-en="Resolved complex operational and contractual issues through negotiations with customers and contractors.">Решал сложные операционные и договорные вопросы посредством переговоров с клиентами и подрядчиками.</li>
+                </ul>
+              </div>
+            </div>
           </details>
-          <details>
-            <summary><span data-en="Myllyn Paras / Kolos Express">Myllyn Paras / Колос Экспресс</span><span class="date">2012–2014</span></summary>
-            <p data-en="Export Manager. Market entry coordination, export documentation, and sales analysis.">Менеджер по экспорту. Координация выхода на рынки, экспортная документация и анализ продаж.</p>
+          <details id="business">
+            <summary>
+              <span class="employer" data-en="MebelVia franchise">Франшиза «Мебельвиа»</span>
+              <span class="position" data-en="Entrepreneurship">Предпринимательский опыт</span>
+              <span class="date">2017–2018</span>
+            </summary>
+            <div class="job-body">
+              <p class="print-only" data-en="Co-ran furniture stores in Chekhov and Podolsk, overseeing operations, sales, accounting and suppliers.">Управлял мебельными магазинами в Чехове и Подольске: продажи, учёт, поставщики.</p>
+              <p class="screen-only" data-en="Co-ran a furniture retail business. Opened and managed stores in Chekhov and Podolsk, overseeing sales, accounting, supplier relations and day-to-day operations.">Совместный бизнес по продаже мебели. Открытие и управление магазинами в Чехове и Подольске, организация продаж, финансовый учёт, взаимодействие с поставщиками и операционное управление.</p>
+            </div>
           </details>
-          <details>
-            <summary><span data-en="Additional experience">Дополнительный опыт</span></summary>
-            <p data-en="RTK: worked with customer and operational data in 1C and Excel, prepared reports, and checked data quality.">РТК: работа с клиентскими и операционными данными в 1С и Excel, подготовка отчётности и контроль качества данных.</p>
+          <details id="trade">
+            <summary>
+              <span class="employer" data-en="Kolos-Express LLC · Myllyn Paras Oy Konserni, Finland">ООО «Колос-Экспресс» · Myllyn Paras Oy Konserni, Финляндия</span>
+              <span class="position" data-en="Executive Driver → Export Manager">Персональный водитель руководителя → Менеджер по экспорту</span>
+              <span class="date">2012–2014</span>
+            </summary>
+            <div class="job-body">
+              <p class="print-only" data-en="Joined Myllyn Paras as personal driver to its Commercial Director in Russia, Panu Kimmo. Put myself forward for an export manager vacancy and moved into the role. Worked in Russian with the Finnish director and a Russian-speaking colleague at the head office.">Начал как водитель Пану Киммо, коммерческого директора Myllyn Paras в России. Сам предложил свою кандидатуру и стал менеджером по экспорту. Общался на русском с руководителем и сотрудницей финского офиса.</p>
+              <p class="print-only" data-en="Developed export sales, negotiated with distributors, prepared documentation and analyzed prices and margins. Traveled to Armenia, Georgia, Belarus and Ukraine for work. Traveled to Finland as the executive’s driver.">Развивал экспортные продажи, участвовал в переговорах, готовил документы, анализировал цены и маржу. Рабочие поездки: Армения, Грузия, Беларусь, Украина; Финляндия — как водитель.</p>
+              <div class="screen-only">
+                <p data-en="I joined Myllyn Paras, an international Finnish food manufacturer, as personal driver to Panu Kimmo, the group’s Commercial Director in Russia.">Начал работу в международном финском производственном концерне Myllyn Paras в должности персонального водителя Пану Киммо (Panu Kimmo), коммерческого директора концерна в России.</p>
+                <p class="result" data-en="Eleven months later, when he asked me to recommend someone for an export manager opening, I put myself forward. I arranged for a replacement in my previous role and moved into export sales.">Через 11 месяцев Пану Киммо попросил порекомендовать кандидата на должность менеджера по экспорту. Я предложил свою кандидатуру. Организовал подбор сотрудника себе на замену и стал менеджером по экспорту.</p>
+                <p data-en="We spoke Russian, which was not his first language. I also worked with a Russian-speaking colleague at the Finnish head office. I learned to navigate language and cultural differences, and working with him motivated me to study English regularly.">С Пану Киммо мы говорили по-русски, хотя русский не был для него родным. Я также работал с русскоязычной сотрудницей головного офиса в Финляндии. Научился преодолевать языковые и культурные барьеры. Работа с финским руководителем стала одним из стимулов к систематическому изучению английского.</p>
+                <h3 class="screen-only" data-en="Export operations and commercial analysis">Экспортные операции и коммерческая аналитика</h3>
+                <ul>
+                  <li data-en="Developed export sales in Armenia, Belarus, Georgia, Kazakhstan and Ukraine. Attended international trade shows and took part in negotiations with distributors and retail chains.">Развивал экспортные продажи в Армении, Беларуси, Грузии, Казахстане и Украине. Участвовал в международных выставках и переговорах с дистрибьюторами и торговыми сетями.</li>
+                  <li data-en="Prepared proposals, presentations and export documents. Worked with Incoterms, packaging and labeling requirements.">Готовил коммерческие предложения, презентации и экспортные документы. Работал с условиями Incoterms, требованиями к упаковке и маркировке.</li>
+                  <li data-en="Analyzed sales, prices, margins and terms of trade. Worked with marketing budgets.">Анализировал продажи, цены, маржинальность и условия сотрудничества. Работал с маркетинговыми бюджетами.</li>
+                  <li data-en="Traveled to Armenia, Georgia, Belarus and Ukraine for work. Made several trips to Finland as the executive’s driver.">Выезжал по работе в Армению, Грузию, Беларусь и Украину. В Финляндию неоднократно ездил в качестве персонального водителя руководителя.</li>
+                  <li data-en="Received a professional reference from the company’s General Director.">Получил профессиональную рекомендацию генерального директора компании.</li>
+                </ul>
+              </div>
+            </div>
           </details>
-          <details open>
-            <summary><span data-en="AST">АСТ</span><span class="date" data-en="Mar 2026 – present">март 2026 – н. в.</span></summary>
-            <p data-en="Head of Logistics Digital Transformation.">Руководитель направления цифровизации логистики.</p>
+          <details id="additional">
+            <summary>
+              <span class="employer" data-en="Additional experience">Дополнительный опыт</span>
+            </summary>
+            <div class="job-body">
+              <p class="print-only" data-en="Telecommunications, logistics, customer service and technical roles. Hands-on exposure to 1C and Cleverence integration with retail hardware.">Телеком, логистика и клиентский сервис. На практике знаком с интеграцией 1С, Клеверенс и торгового оборудования.</p>
+              <p class="screen-only" data-en="Worked in telecommunications, transport logistics, customer service and technical roles.">Работал в телекоммуникациях, транспортной логистике, клиентском обслуживании и на технических должностях.</p>
+              <p class="screen-only" data-en="Gained hands-on exposure to integrating 1C and Cleverence with retail hardware, including mobile data terminals, and diagnosing communication issues between software and hardware.">На практике знаком с интеграцией 1С, Клеверенс и торгового оборудования, включая терминалы сбора данных. Участвовал в диагностике взаимодействия программ и устройств.</p>
+            </div>
           </details>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-en="Independent technology projects">Собственные технологические проекты</h2>
+        <div class="projects-grid">
+          <article class="project project-email" aria-labelledby="email-title">
+            <div class="project-copy">
+              <p class="project-meta" data-en="In development">В разработке</p>
+              <h3 id="email-title" lang="en">Email Intelligence Pipeline</h3>
+              <p data-en="When an employee leaves without handing over their work, client contacts and agreements can be left buried in their email. The tool extracts contacts for people and companies from archived messages.">Когда сотрудник уходит и не передаёт дела, в его переписке остаются контакты клиентов и договорённости. Инструмент извлекает из архива контакты людей и компаний.</p>
+              <p data-en="Development goal: use the correspondence to show what the employee was responsible for and which agreements need follow-up.">Цель разработки — по переписке показывать, за что отвечал сотрудник и какие договорённости нужно подхватить.</p>
+              <p class="screen-only" data-en="The archive retains source files and checks their integrity. Potential duplicate contacts go to a local interface for manual review.">Архив сохраняет исходные файлы и проверяет их целостность. Возможные дубликаты контактов попадают в локальный интерфейс для ручной проверки.</p>
+              <p class="stack" lang="en">Python · IMAP · PostgreSQL · dbt · Docker · Data Quality · Identity Resolution</p>
+            </div>
+            <details class="project-stats screen-only">
+              <summary data-en="Technical statistics · Oct 16, 2026">Техническая статистика · 16.10.2026</summary>
+              <ul>
+                <li data-en="5,073 archived emails">5 073 письма в архиве</li>
+                <li data-en="216,662 extracted entity records">216 662 записи о сущностях</li>
+                <li data-en="30,965 relationships identified">30 965 выявленных связей</li>
+                <li data-en="27 dbt data marts and 72 tests">27 витрин и 72 теста dbt</li>
+              </ul>
+            </details>
+            <ol class="architecture" aria-label="Схема проекта" data-en-label="Project workflow">
+              <li><b>IMAP</b><span data-en="Ingest and archive">Загрузка и архив</span></li>
+              <li><b>Python</b><span data-en="Entity extraction">Извлечение сущностей</span></li>
+              <li><b>PostgreSQL</b><span data-en="Relationship storage">Хранение связей</span></li>
+              <li><b>dbt</b><span data-en="Data marts and tests">Витрины и тесты</span></li>
+              <li><b>Web UI</b><span data-en="Duplicate review">Проверка дубликатов</span></li>
+            </ol>
+          </article>
+          <article class="project" aria-labelledby="football-title">
+            <div class="project-copy">
+              <p class="project-meta" data-en="In development · Working prototype">В разработке · Рабочий прототип</p>
+              <h3 id="football-title" lang="en">Football Data Platform</h3>
+              <p class="project-kind" data-en="Match analysis from event data">Анализ матчей по игровым событиям</p>
+              <p data-en="Match Lab turns event logs into interactive pass and shot maps, cumulative xG charts and player comparisons.">В Match Lab можно изучить события матча на картах передач и ударов, проследить динамику ожидаемых голов (xG) и сравнить статистику игроков.</p>
+              <p class="screen-only" data-en="Airflow orchestrates ingestion and transformation. PostgreSQL tracks dataset versions. The Django API serves analytical data from ClickHouse to the React interface.">Airflow управляет загрузкой и преобразованием данных. В PostgreSQL хранится каталог версий наборов данных. Интерфейс React получает показатели из ClickHouse через API на Django.</p>
+              <a class="source" href="https://github.com/Romanweiss/football-data-platform"><span data-en="View on GitHub">Проект на GitHub</span> <span aria-hidden="true">↗</span></a>
+              <p class="stack" lang="en">Python · Airflow · S3 · PySpark · PostgreSQL · ClickHouse · Django · React · TypeScript · Docker</p>
+            </div>
+            <div class="gallery">
+              <button type="button" class="preview" aria-haspopup="dialog">
+                <img src="./assets/football.webp" width="1232" height="1165" loading="lazy" decoding="async" alt="">
+                <span data-en="Pass map · StatsBomb Open Data">Карта передач · StatsBomb Open Data</span>
+              </button>
+            </div>
+            <ol class="architecture" aria-label="Схема проекта" data-en-label="Project workflow">
+              <li><b>Bronze</b><span data-en="StatsBomb JSON in S3">StatsBomb JSON в S3</span></li>
+              <li><b>Silver</b><span data-en="PySpark normalization">Очистка в PySpark</span></li>
+              <li><b>Gold</b><span data-en="Match metrics">Метрики матчей</span></li>
+              <li><b>ClickHouse</b><span data-en="API data marts">Витрины для API</span></li>
+              <li><b>Django → React</b><span data-en="API and charts">API и визуализация</span></li>
+            </ol>
+          </article>
+          <article class="project" aria-labelledby="academy-title">
+            <div class="project-copy">
+              <p class="project-meta" data-en="In active development">Активная разработка</p>
+              <h3 id="academy-title" lang="en">Awakening Academy</h3>
+              <p class="project-kind" data-en="An interactive platform for learning exercise physiology">Интерактивная платформа по спортивной физиологии</p>
+              <p data-en="I built three modules on skeletal muscle, energy systems, and fatigue and recovery. Learners explore mathematical models in interactive labs, then take tests and review mistakes.">Самостоятельно разработал три модуля: «Скелетная мышца», «Энергетика мышечной работы», «Утомление и восстановление». Учащиеся экспериментируют с математическими моделями в лабораториях, проходят тесты и разбирают ошибки.</p>
+              <p class="screen-only" data-en="Lessons combine scientific material, 2D diagrams and interactive 3D models. Course pages load on demand. I use Codex for AI-assisted development. Biomechanics is the next area of development.">В уроках сочетаю научные материалы, 2D-схемы и интерактивные 3D-модели. Часть страниц загружается по запросу. Использую Codex для AI-assisted development. Следующее направление развития — биомеханика.</p>
+              <p class="screen-only" data-en="GitHub Actions builds the Docker image, runs linting, type checks and Vitest tests, then checks the running application.">В GitHub Actions при сборке Docker-образа запускаются линтер, проверка типов и тесты Vitest. Затем проверяется работа приложения в контейнере.</p>
+              <p class="print-only" data-en="I use Codex for AI-assisted development and run automated checks in GitHub Actions.">Использую Codex для AI-assisted development и запускаю автоматические проверки в GitHub Actions.</p>
+              <p class="stack" lang="en">React · TypeScript · Vite · Tailwind CSS · Three.js · React Three Fiber · Vitest · Docker · GitHub Actions</p>
+            </div>
+            <div class="gallery">
+              <button type="button" class="preview" aria-haspopup="dialog">
+                <img src="./assets/model.webp" width="1360" height="840" loading="lazy" decoding="async" alt="">
+                <span data-en="3D mitochondrion model">3D-модель митохондрии</span>
+              </button>
+              <button type="button" class="preview" aria-haspopup="dialog">
+                <img src="./assets/lab.webp" width="1360" height="840" loading="lazy" decoding="async" alt="">
+                <span data-en="Interactive lab">Лаборатория</span>
+              </button>
+              <button type="button" class="preview" aria-haspopup="dialog">
+                <img src="./assets/academy.webp" width="1360" height="840" loading="lazy" decoding="async" alt="">
+                <span data-en="Learning interface">Учебный интерфейс</span>
+              </button>
+            </div>
+            <ol class="architecture" aria-label="Схема проекта" data-en-label="Project workflow">
+              <li><b>MDX</b><span data-en="Lesson content">Материалы уроков</span></li>
+              <li><b>React</b><span data-en="Parameter controls">Выбор параметров</span></li>
+              <li><b>TypeScript</b><span data-en="Model calculations">Расчёт модели</span></li>
+              <li><b>2D / 3D</b><span data-en="Charts and models">Графики и модели</span></li>
+              <li><b>Quiz</b><span data-en="Answer review">Разбор ошибок</span></li>
+            </ol>
+          </article>
         </div>
       </section>
 
       <section id="skills" class="section" aria-labelledby="skills-title">
         <h2 id="skills-title" data-en="Technology skills">Технологические компетенции</h2>
-        <ul class="skills-list">
-          <li><h3 lang="en">Programming &amp; Development</h3><span data-en="Projects">Проекты</span><p class="stack" lang="en">Python · TypeScript · React · Vite · Tailwind CSS · Three.js · Plotly · Django REST Framework</p></li>
-          <li><h3 lang="en">Data Engineering</h3><span data-en="Internship and projects">Стажировка и проекты</span><p class="stack" lang="en">PostgreSQL · ClickHouse · Airflow · PySpark · S3 · dbt · IMAP</p></li>
-          <li><h3 lang="en">Infrastructure &amp; DevOps</h3><span data-en="Projects">Проекты</span><p class="stack" lang="en">Docker · GitHub Actions</p></li>
-          <li><h3 lang="en">AI-assisted Development</h3><span data-en="Awakening Academy project">Проект Awakening Academy</span><p data-en="Using AI tools during development.">Применение AI-инструментов в разработке.</p></li>
-          <li><h3 lang="en">Business Automation</h3><span data-en="Commercial experience">Коммерческий опыт</span><p data-en="Operational reporting, logistics digitalization, and data quality checks.">Операционная отчётность, цифровизация логистики и контроль качества данных.</p></li>
+        <div class="print-only skills-print">
+          <p data-en="Commercial work: Python, JavaScript, Apps Script, Google Forms and Sheets, Excel, 1C, MikroTik.">Коммерческий опыт: Python, JavaScript, Apps Script, Google Forms и Sheets, Excel, 1С, MikroTik.</p>
+          <p data-en="Data (internship and projects): SQL, PostgreSQL, Kafka, MongoDB, ClickHouse, PySpark, Airflow, S3, dbt, Grafana.">Данные (стажировка и проекты): SQL, PostgreSQL, Kafka, MongoDB, ClickHouse, PySpark, Airflow, S3, dbt, Grafana.</p>
+          <p data-en="Independent projects: Django, REST API, React, TypeScript, Docker Compose, GitHub Actions, Git, Vitest, Three.js and Codex.">Собственные проекты: Django, REST API, React, TypeScript, Docker Compose, GitHub Actions, Git, Vitest, Three.js и Codex.</p>
+        </div>
+        <ul class="skills-list screen-only">
+          <li><h3 data-en="Business automation">Автоматизация бизнеса</h3><span data-en="Commercial work">Коммерческий опыт</span><p class="stack" data-en="Python · JavaScript · Apps Script · Google Forms / Sheets · Excel · 1C">Python · JavaScript · Apps Script · Google Forms / Sheets · Excel · 1С</p></li>
+          <li><h3 data-en="IT infrastructure">IT-инфраструктура</h3><span data-en="Commercial work">Коммерческий опыт</span><p class="stack" data-en="MikroTik · 1C server · Remote access · Corporate email">MikroTik · Сервер 1С · Удалённый доступ · Корпоративная почта</p></li>
+          <li><h3 data-en="Data engineering">Инженерия данных</h3><span data-en="Nova Data internship">Стажировка Nova Data</span><p class="stack" lang="en">SQL · PostgreSQL · Kafka · MongoDB · ClickHouse · PySpark · Airflow · S3 / MinIO · Grafana</p></li>
+          <li><h3 data-en="Data platforms">Платформы данных</h3><span data-en="Independent projects">Собственные проекты</span><p class="stack" lang="en">Python · dbt · PySpark · Django · REST API · PostgreSQL · ClickHouse · Docker Compose</p></li>
+          <li><h3 data-en="Web development and CI">Веб-разработка и CI</h3><span data-en="Independent projects">Собственные проекты</span><p class="stack" lang="en">TypeScript · React · Vite · HTML / CSS · Three.js · Git · GitHub Actions · Vitest</p></li>
+          <li><h3 data-en="AI tools">Инструменты ИИ</h3><span data-en="Analysis and development">Анализ и разработка</span><p class="stack" lang="en">Codex · LLM · Ollama · AI-assisted development</p></li>
+          <li><h3 data-en="Further study">Обучение</h3><span data-en="Degree and coursework">Вуз и курсы</span><p class="stack" data-en="AI and big data · Algorithms and data structures · Advanced Excel">ИИ и большие данные · Алгоритмы и структуры данных · Excel Advanced</p></li>
         </ul>
+        <p class="skill-note screen-only" data-en="I also work in Linux / WSL and have hands-on exposure to 1C and Cleverence integration with retail hardware.">Также работаю с Linux / WSL. Знаком на практике с интеграцией 1С, Клеверенс и торгового оборудования.</p>
       </section>
 
       <section id="education" class="section" aria-labelledby="education-title">
         <h2 id="education-title" data-en="Education">Образование</h2>
         <div class="education-grid">
-          <article><span class="date">2025–2028</span><h3 data-en="Artificial Intelligence and Big Data">Искусственный интеллект и большие данные</h3><p data-en="Applied Informatics · Synergy University">Прикладная информатика · Университет «Синергия»</p></article>
-          <article><span class="date">2013</span><h3 data-en="Financial Management">Финансовый менеджмент</h3><p data-en="Finance and Credit · Synergy University">Финансы и кредит · Университет «Синергия»</p></article>
+          <article><span class="date" data-en="2025–2028 · Second degree in progress">2025–2028 — второе высшее образование, в процессе</span><h3 data-en="Artificial Intelligence and Big Data">Искусственный интеллект и большие данные</h3><p data-en="Applied Informatics · Synergy University">Прикладная информатика · МФПУ «Синергия»</p></article>
+          <article><span class="date" data-en="2013 · University degree">2013 — высшее образование</span><h3 data-en="Financial Management">Финансовый менеджмент</h3><p data-en="Finance and Credit · Synergy University">Финансы и кредит · МФПУ «Синергия»</p></article>
         </div>
-        <h3 class="subheading" data-en="Additional training">Дополнительное обучение</h3>
-        <ul class="training">
-          <li data-en="Nova Data · Data engineering internship, Oct 2025 – Mar 2026">Nova Data · стажировка по инженерии данных, окт. 2025 – март 2026</li>
-          <li data-en="TOP Academy · Python Web Development">Академия TOP · Python Web Development</li>
-          <li data-en="Specialist Training Center · Microsoft Excel Advanced">Учебный центр «Специалист» · Microsoft Excel Advanced</li>
-          <li data-en="Stepik · Python, SQL, Git, and algorithms">Stepik · Python, SQL, Git, алгоритмы</li>
+        <h3 class="subheading" data-en="Additional training">Дополнительное образование</h3>
+        <p class="print-only" data-en="Nova Data (data engineering internship); TOP Computer Academy (Python Web Development); Specialist Training Center (Microsoft Excel Advanced); Stepik (Python, SQL, Git, algorithms and data structures).">Nova Data (стажировка по инженерии данных); академия TOP (Python Web Development); центр «Специалист» (Microsoft Excel Advanced); Stepik (Python, SQL, Git, алгоритмы и структуры данных).</p>
+        <ul class="training screen-only">
+          <li data-en="Nova Data · Data Engineering Internship">Nova Data — Data Engineering Internship.</li>
+          <li data-en="TOP Computer Academy · Python Web Development">Компьютерная академия TOP — Python Web Development.</li>
+          <li data-en="Specialist Training Center at Bauman Moscow State Technical University · Microsoft Excel Advanced">Учебный центр «Специалист» при МГТУ им. Н. Э. Баумана — Microsoft Excel Advanced.</li>
+          <li data-en="Stepik · Python, SQL, Git, algorithms and data structures">Stepik — Python, SQL, Git, алгоритмы и структуры данных.</li>
         </ul>
         <h3 class="subheading" data-en="Languages">Языки</h3>
-        <p data-en="Russian: native · English: B2">Русский: родной · Английский: B2</p>
+        <p><span data-en="Russian: native.">Русский — родной.</span> <span data-en="English: B1–B2, with daily conversation practice and a focus on technical vocabulary.">Английский — B1–B2, ежедневная разговорная практика и изучение технической терминологии.</span></p>
       </section>
 
-      <section class="section" aria-labelledby="interests-title">
+      <section class="section narrative interests" aria-labelledby="interests-title">
         <h2 id="interests-title" data-en="Outside work">За пределами профессии</h2>
-        <p data-en="Photography, strength training, independent road trips, exploring new places, mountain trails, and hiking.">Фотография, силовые тренировки, самостоятельные автомобильные путешествия, исследование новых территорий, горные и пешие маршруты.</p>
+        <div>
+          <p class="print-only" data-en="I lived in Türkiye for two years. I plan international road trips and mountain hikes, take photographs and train with weights.">Два года жил в Турции. Сам планирую автомобильные путешествия и походы в горах. Увлекаюсь фотографией и силовыми тренировками.</p>
+          <p class="screen-only" data-en="I spent two years in Türkiye, adapting to a different language and culture.">Два года жил в Турции и осваивался в новой языковой и культурной среде.</p>
+          <p class="screen-only" data-en="I plan my own international road trips and mountain hikes, take photographs and train regularly with weights.">Сам планирую автомобильные путешествия по разным странам и пешие маршруты в горах. Увлекаюсь фотографией, регулярно занимаюсь силовыми тренировками.</p>
+        </div>
       </section>
 
       <section id="contacts" class="section contacts" aria-labelledby="contacts-title">
@@ -217,6 +410,13 @@
       </section>
     </div>
   </main>
-  <footer class="shell site-footer"><a href="../" data-en="Main resume">Основное резюме</a></footer>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <form method="dialog">
+      <strong id="viewer-title"></strong>
+      <button type="button" class="zoom" aria-pressed="false" data-en="Actual size">Масштаб 1:1</button>
+      <button type="submit" autofocus data-en="Close">Закрыть</button>
+    </form>
+    <div class="viewer-content" tabindex="0" role="region" aria-labelledby="viewer-title"></div>
+  </dialog>
 </body>
 </html>
